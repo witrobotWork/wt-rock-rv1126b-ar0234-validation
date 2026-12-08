@@ -6,3 +6,5 @@ __pycache__/
 software-result.json
 edge-result.json
 video-result.json
+
+captures/

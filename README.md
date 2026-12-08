@@ -2,7 +2,15 @@
 
 WT-Rock / RV1126B 双路 DECXIN-3478V1 / AR0234 测试数据与离线分析代码：双路 RAW 和视频验证、外触发检查、STRB 相位统计、相机—IMU 软件时间关联。
 
-**记录日期：2026-12-03、2026-12-07；归档与复核：2026-12-08。** 本仓库是验证工程，未包含完整 BSP、固件或传感器驱动。硬件连接按 CSI0 / CSI1 标识；原始数据沿用当次 `/dev/video0`、`/dev/video11`、D0/D1 标识，不凭编号推定映射。
+**记录日期：2026-12-03、2026-12-07；归档与复核：2026-12-08。** 本仓库用于内部研发交接：完整固件通过同仓库私有 Release 分发，Git 树保存镜像运行文件快照、PC 预览与离线分析源码。完整 BSP/私有传感器驱动不在本包。硬件连接按 CSI0 / CSI1 标识；原始数据沿用当次 `/dev/video0`、`/dev/video11`、D0/D1 标识，不凭编号推定映射。
+
+## 内部交接快速入口
+
+1. [下载固件与校验](firmware/README.md)（内部 UNSIGNED 候选，未全新烧录验收）。
+2. [板端版本核对、双摄启动/停止、ADB 预览与回退](docs/HANDOVER.md)。
+3. [Windows 双路同窗、拍照和录像](host/README.md)。
+4. [配套运行文件哈希](handover/image-runtime-manifest.json)及[接手验收清单](handover/STATUS.md)。
+5. [二次开发源码及缺少的完整 BSP 依赖](src/README.md)。
 
 ## 实测配置与结果
 
@@ -20,9 +28,16 @@ WT-Rock / RV1126B 双路 DECXIN-3478V1 / AR0234 测试数据与离线分析代�
 
 这些是各自测量窗口的观测值。STRB 相位、软件最近邻配对和两个视频同时显示都不能直接当作曝光—IMU 内部采样同步精度；60 秒 RAW 结果略低于每路 60 fps。具体方法与统计范围见 [验证结果](docs/VALIDATION.md)、[外触发与 STRB](docs/TRIGGER.md)、[相机—IMU 时间关联](docs/SOFTWARE-SYNC.md)。
 
+镜像与实验对应关系：12-03 固件不含 12-07 外触发候选；镜像打包通过不等于此前所有测试都在该完整 IMG 冷启动上通过。
+
 ## 目录结构
 
 ```text
+firmware/                 私有 Release 完整 IMG 链接与哈希
+runtime/                  从对应镜像提取的运行快照（非通用安装包）
+host/                     显式设备选择的 Windows 预览源码
+src/                      V4L2 控制工具及 RTSP 历史参考源码
+handover/                 版本对应清单、缺口和接手验收
 scripts/                  离线时间戳分析、CSV 复算、视频校验、仓库自检
 validation/2026-12-03/     双路 MP4 导出统计与复核结果
 validation/2026-12-07/     时间戳 JSONL、统计 JSON、逐次 CSV、原始 DSL
@@ -107,4 +122,4 @@ python -I scripts/verify_videos.py media/2026-12-03 --output video-result.json
 
 ## 来源与许可
 
-仓库为已授权的 Private 工程资料归档，保留现场原图、原视频和原波形。未分发完整固件、私有驱动源码、SDK、访问凭据或订单隐私。供应商文件和第三方开发工程保留各自权利；不为整个混合归档擅自指定统一开源许可证，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+仓库为已授权的 Private 工程资料归档，保留现场原图、原视频和原波形。完整工程固件仅以本私有仓库 Release 附件交接；未单独分发私有驱动源码、完整 SDK、访问凭据或订单隐私。供应商文件和第三方开发工程保留各自权利；不为整个混合归档擅自指定统一开源许可证，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

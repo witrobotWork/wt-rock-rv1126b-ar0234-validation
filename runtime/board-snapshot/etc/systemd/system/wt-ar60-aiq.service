@@ -1,0 +1,10 @@
+[Unit]
+Description=AR0234 dual ISP image processing (on demand)
+[Service]
+Type=simple
+ExecStartPre=/usr/bin/python3 -I -B /usr/local/lib/wt-ar60/check.py
+ExecStart=/usr/bin/rkaiq_3A_server
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=15
+RuntimeMaxSec=infinity

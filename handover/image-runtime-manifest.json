@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "image_sha256": "be3cf80ec15bde57caf7a429fc7b0cc8fa2ab27ef501e0b01fb6086514465646",
+  "method": "read-only debugfs extraction",
+  "files": [
+    {
+      "path": "/etc/systemd/system/wt-ar60-aiq.service",
+      "file": "runtime/board-snapshot/etc/systemd/system/wt-ar60-aiq.service",
+      "bytes": 262,
+      "sha256": "34153ce90941e546569b0a3b03970fefb0be5f780fcb08690ff865cc5a5c454d"
+    },
+    {
+      "path": "/etc/systemd/system/wt-ar60-stable.service",
+      "file": "runtime/board-snapshot/etc/systemd/system/wt-ar60-stable.service",
+      "bytes": 479,
+      "sha256": "d35fed5553b0303d58952392001199dfddf66567e4060ce32aa3d977bc6c55fd"
+    },
+    {
+      "path": "/etc/wt-rock-camera-profile",
+      "file": "runtime/board-snapshot/etc/wt-rock-camera-profile",
+      "bytes": 12,
+      "sha256": "ee1dd11bc5b72c55ecd721cd48e30582cab9ee623c6cf23bbbf539ca70b186e4"
+    },
+    {
+      "path": "/etc/wt-rock-image-build",
+      "file": "runtime/board-snapshot/etc/wt-rock-image-build",
+      "bytes": 55,
+      "sha256": "7cdb746b07ed479bc819a0a5e630d88384d8f5ce2886512caba8d6ebd49bc8c2"
+    },
+    {
+      "path": "/usr/local/bin/wt-camera-control",
+      "file": "runtime/board-snapshot/usr/local/bin/wt-camera-control",
+      "bytes": 20656,
+      "sha256": "d9ff5ab87c68cc7bcb96ebb46f48dd30b4a1227449fbf98c5a923a2b7b749597"
+    },
+    {
+      "path": "/usr/local/lib/wt-ar60/apply.py",
+      "file": "runtime/board-snapshot/usr/local/lib/wt-ar60/apply.py",
+      "bytes": 251,
+      "sha256": "0815d371365c251b008fd4f92972dc463f7578b4e87a350eb96efcf6514b30a9"
+    },
+    {
+      "path": "/usr/local/lib/wt-ar60/ar-default-profile.json",
+      "file": "runtime/board-snapshot/usr/local/lib/wt-ar60/ar-default-profile.json",
+      "bytes": 1121,
+      "sha256": "0a68640d430af82afc148ee6c67723e7ab1398d84e0898c9146bf633b9a8392d"
+    },
+    {
+      "path": "/usr/local/lib/wt-ar60/check.py",
+      "file": "runtime/board-snapshot/usr/local/lib/wt-ar60/check.py",
+      "bytes": 384,
+      "sha256": "32a813cc658345506c2b1b5c345befcebc534320fea19dc62085cd7bda06d602"
+    },
+    {
+      "path": "/usr/local/lib/wt-ar60/dual-rtsp-timestamped",
+      "file": "runtime/board-snapshot/usr/local/lib/wt-ar60/dual-rtsp-timestamped",
+      "bytes": 210280,
+      "sha256": "427850ca7ecd5e1615d031f5ec5a20149649aa981d14321d942165450d757f7b"
+    },
+    {
+      "path": "/usr/local/lib/wt-ar60/librockit.so",
+      "file": "runtime/board-snapshot/usr/local/lib/wt-ar60/librockit.so",
+      "bytes": 1460080,
+      "sha256": "a2bf0d85280a91749f464acf19d1489f42a20d0207a9b33bc2f50afa9c51c478"
+    }
+  ],
+  "board_test": "not performed during handover packaging",
+  "host_change": "Historical GPU viewer changed to explicit --serial/--adb/--output, private helper removed; syntax-only validation, not rerun on board"
+}

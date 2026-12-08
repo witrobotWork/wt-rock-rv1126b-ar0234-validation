@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "sensor": "AR0234",
+  "bindings": [
+    "m00_b_ar0234 4-0010",
+    "m01_b_ar0234 1-0010"
+  ],
+  "exposure_rows": 1464,
+  "analogue_gain": 16,
+  "display": [
+    {
+      "black_bgr": [
+        14.0,
+        9.0,
+        11.0
+      ],
+      "wb_bgr": [
+        0.9794781652351501,
+        1.036713388020879,
+        0.985744708603799
+      ],
+      "brightness": 1.0,
+      "contrast": 1.0,
+      "gamma": 1.0
+    },
+    {
+      "black_bgr": [
+        15.0,
+        10.0,
+        12.0
+      ],
+      "wb_bgr": [
+        0.9870392468333361,
+        1.027360098473404,
+        0.9866793170447462
+      ],
+      "brightness": 1.0,
+      "contrast": 1.0,
+      "gamma": 1.0
+    }
+  ],
+  "calibration_status": "Measured ISP/encoded BGR display correction; not RAW sensor calibration",
+  "calibration_date": "2026-12-03",
+  "calibration_sources": {
+    "black": "calibration-black-gain16-20261203-A.json",
+    "white": "calibration-white-gain16-20261203-A.json"
+  },
+  "calibration_scope": "Two current AR modules, fixed exposure 1464 rows, gain16, current lighting; recalibrate if lighting/module changes"
+}

@@ -1,0 +1,14 @@
+[Unit]
+Description=Dual AR0234 1920x1080 60fps preview (on demand)
+Requires=wt-ar60-aiq.service
+After=wt-ar60-aiq.service
+[Service]
+Environment=LD_LIBRARY_PATH=/usr/local/lib/wt-ar60
+Type=simple
+ExecStartPre=/usr/bin/python3 -I -B /usr/local/lib/wt-ar60/check.py
+ExecStart=/usr/local/lib/wt-ar60/dual-rtsp-timestamped 1920 1080 60 12000
+ExecStartPost=/usr/bin/python3 -I -B /usr/local/lib/wt-ar60/apply.py
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=15
+RuntimeMaxSec=infinity
