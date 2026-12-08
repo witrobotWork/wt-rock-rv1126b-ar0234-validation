@@ -1,0 +1,55 @@
+{
+  "archive_date": "2026-12-08",
+  "adapted_files": [
+    {
+      "file": "validation/2026-12-03/video-validation.json",
+      "source_name": "validation.json",
+      "original_sha256": "95fabdda5b677a3b093d62a7e713e85947d8afa41a052fe7c03840f0d16909fb",
+      "change": "Source path changed to portable filename; measurement values unchanged"
+    },
+    {
+      "file": "validation/2026-12-07/strb-analysis.json",
+      "source_name": "analysis.json",
+      "original_sha256": "8382a209e22813b73b7a7e36a954686ef05a17c47182324780a3350adaedf78e",
+      "change": "Source path changed to portable filename; measurement values unchanged"
+    },
+    {
+      "file": "validation/2026-12-07/JY931-summary.json",
+      "source_name": "summary.json",
+      "original_sha256": "adc02c5711e1efefe4bed694e6d81578ac42d7f1c7dcfbe6e52e9d479c98f1f7",
+      "change": "Source path changed to portable filename; measurement values unchanged"
+    },
+    {
+      "file": "validation/2026-12-07/software-summary-us.json",
+      "source_name": "summary-us.json",
+      "original_sha256": "652db8a638c5918c2d7bfaf560ba2211dc4cfe7cf39d1265e4b5daed9081fac2",
+      "change": "Source path changed to portable filename; measurement values unchanged"
+    },
+    {
+      "file": "validation/2026-12-07/trigger-result.json",
+      "source_name": "result.json",
+      "original_sha256": "38b905e0ba40871513fa1e8656e8280c8b13ecb308ad83ddf5de54bb9b359767",
+      "change": "Removed unrelated dmesg containing network interface identifiers"
+    },
+    {
+      "file": "validation/2026-12-07/JY931-evidence.html",
+      "source_name": "测试证据说明.html",
+      "original_sha256": "18012d602f087c69d89556bb184af29666c5119f50cd9997d2d58c0d1d6a2784",
+      "change": "Repaired relative links to archived file locations; values and waveform unchanged"
+    },
+    {
+      "file": "validation/2026-12-07/RESULTS.md",
+      "source_name": "RESULTS.md",
+      "original_sha256": "cac72cc24aa23f33f98fb9e4521d3d9475155205b32915e4d671ad684cdb0e9b",
+      "change": "Report copied with table spacing and archive-relative links; updated distribution status; numerical results unchanged"
+    }
+  ],
+  "timestamp_derivative": {
+    "source": "wt_sync_run62_20261207.jsonl",
+    "source_sha256": "019351dd11308fc889ca5b35e981f5248f2d96674b1127e51c453b7e52f606bc",
+    "output": "2026-12-07/software-timestamps.jsonl",
+    "removed": "serial_read entries and all hex payload fields",
+    "preserved": "all frame/IMU timestamps, frame sequence/flags, packet types and capture metadata"
+  },
+  "unchanged_media": "MP4, PNG, JPG, PDF and DSL files are byte copies; see SHA256SUMS"
+}

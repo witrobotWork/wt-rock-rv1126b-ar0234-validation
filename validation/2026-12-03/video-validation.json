@@ -1,0 +1,30 @@
+[
+  {
+    "file": "AR0234-camera0-1080p60-15sec.mp4",
+    "frames": 899,
+    "fps": 59.882635369431846,
+    "pts_span_seconds": 14.996,
+    "sizes": [
+      [
+        1920,
+        1080
+      ]
+    ],
+    "errors": [],
+    "bytes": 22461369
+  },
+  {
+    "file": "AR0234-camera1-1080p60-15sec.mp4",
+    "frames": 899,
+    "fps": 59.882635369431846,
+    "pts_span_seconds": 14.996,
+    "sizes": [
+      [
+        1920,
+        1080
+      ]
+    ],
+    "errors": [],
+    "bytes": 22361894
+  }
+]

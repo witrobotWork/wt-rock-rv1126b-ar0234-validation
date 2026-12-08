@@ -1,0 +1,124 @@
+{
+  "source": "wt_sync_run62_20261207.jsonl (local source; timestamps-only derivative archived)",
+  "sha256": "019351dd11308fc889ca5b35e981f5248f2d96674b1127e51c453b7e52f606bc",
+  "window_seconds": 60,
+  "delta_definition": "camera userspace DQBUF completion minus nearest same-type IMU read completion",
+  "unit": "us",
+  "clock": "CLOCK_MONOTONIC",
+  "camera_event": "userspace immediately after VIDIOC_DQBUF",
+  "imu_event": "userspace immediately after read; all packets in read share timestamp",
+  "not_exposure_or_internal_sample_sync": true,
+  "cameras": {
+    "/dev/video0": {
+      "frames": 3592,
+      "fps": 59.86666666666667,
+      "to_imu": {
+        "0x51": {
+          "n": 3592,
+          "median_us": -611.1875,
+          "mean_us": -116.92610662583519,
+          "min_us": -2522.042,
+          "max_us": 2534.875,
+          "absolute_p95_us": 2363.4480999999996,
+          "absolute_max_us": 2534.875
+        },
+        "0x52": {
+          "n": 3592,
+          "median_us": -611.1875,
+          "mean_us": -116.92610662583519,
+          "min_us": -2522.042,
+          "max_us": 2534.875,
+          "absolute_p95_us": 2363.4480999999996,
+          "absolute_max_us": 2534.875
+        },
+        "0x53": {
+          "n": 3592,
+          "median_us": -625.0419999999999,
+          "mean_us": -129.1186784521158,
+          "min_us": -3051.417,
+          "max_us": 3084.084,
+          "absolute_p95_us": 2374.3997,
+          "absolute_max_us": 3084.084
+        },
+        "0x54": {
+          "n": 3592,
+          "median_us": -614.25,
+          "mean_us": -121.49907293986637,
+          "min_us": -2527.0,
+          "max_us": 2513.875,
+          "absolute_p95_us": 2364.1624999999995,
+          "absolute_max_us": 2527.0
+        }
+      }
+    },
+    "/dev/video11": {
+      "frames": 3593,
+      "fps": 59.88333333333333,
+      "to_imu": {
+        "0x51": {
+          "n": 3593,
+          "median_us": -593.25,
+          "mean_us": -97.24554995825216,
+          "min_us": -2529.042,
+          "max_us": 2520.0,
+          "absolute_p95_us": 2363.2003999999997,
+          "absolute_max_us": 2529.042
+        },
+        "0x52": {
+          "n": 3593,
+          "median_us": -593.25,
+          "mean_us": -97.24554995825216,
+          "min_us": -2529.042,
+          "max_us": 2520.0,
+          "absolute_p95_us": 2363.2003999999997,
+          "absolute_max_us": 2529.042
+        },
+        "0x53": {
+          "n": 3593,
+          "median_us": -595.875,
+          "mean_us": -107.60818953520734,
+          "min_us": -3173.041,
+          "max_us": 3168.666,
+          "absolute_p95_us": 2397.6164,
+          "absolute_max_us": 3173.041
+        },
+        "0x54": {
+          "n": 3593,
+          "median_us": -600.25,
+          "mean_us": -110.66074478151961,
+          "min_us": -2517.375,
+          "max_us": 2531.375,
+          "absolute_p95_us": 2370.1998,
+          "absolute_max_us": 2531.375
+        }
+      }
+    }
+  },
+  "imu": {
+    "0x51": {
+      "count": 12025,
+      "hz": 200.41666666666666
+    },
+    "0x52": {
+      "count": 12025,
+      "hz": 200.41666666666666
+    },
+    "0x53": {
+      "count": 12025,
+      "hz": 200.41666666666666
+    },
+    "0x54": {
+      "count": 12025,
+      "hz": 200.41666666666666
+    }
+  },
+  "camera0_minus_nearest_camera1": {
+    "n": 3592,
+    "median_us": -4307.625,
+    "mean_us": -4306.758111358575,
+    "min_us": -5045.542,
+    "max_us": -3748.208,
+    "absolute_p95_us": 4437.8394,
+    "absolute_max_us": 5045.542
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "source": "DSLogic-U2Basic-la-261207-183355.dsl",
+  "sample_rate_hz": 20000000,
+  "resolution_us": 0.05,
+  "duration_s": 5.0000384,
+  "contact_note": "User reported contact issue corrected; channels restored without a firmware change this test",
+  "channels": [
+    {
+      "channel": 0,
+      "rises": 193,
+      "falls": 192,
+      "median_hz": 50.03953122967144,
+      "median_high_ms": 6.15525
+    },
+    {
+      "channel": 1,
+      "rises": 193,
+      "falls": 192,
+      "median_hz": 50.031645015472286,
+      "median_high_ms": 6.1552
+    }
+  ],
+  "difference_definition": "channel1 minus channel0; positive means channel1 later",
+  "phase": {
+    "rising": {
+      "pairs": 193,
+      "min_us": 350.4,
+      "median_us": 407.4,
+      "mean_us": 510.0178756476684,
+      "max_us": 7931.25,
+      "std_us": 727.1930337936948,
+      "p05_us": 372.81,
+      "p95_us": 554.3199999999999,
+      "peak_to_peak_us": 7580.85
+    },
+    "falling": {
+      "pairs": 192,
+      "min_us": 350.35,
+      "median_us": 407.3,
+      "mean_us": 509.6187500000001,
+      "max_us": 7931.25,
+      "std_us": 729.0659865522433,
+      "p05_us": 372.7925,
+      "p95_us": 552.55,
+      "peak_to_peak_us": 7580.9
+    }
+  },
+  "interpretation": "STRB phase difference during capture without generated external trigger; not verified common-trigger or IMU synchronization accuracy"
+}

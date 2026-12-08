@@ -1,0 +1,170 @@
+{
+  "window_seconds": 60,
+  "window_start_ns": 681150637781,
+  "window_end_ns": 741150637781,
+  "camera_event": "userspace immediately after VIDIOC_DQBUF",
+  "imu_event": "userspace immediately after read; all packets in read share timestamp",
+  "delta_definition": "camera DQBUF completion minus nearest same-type IMU read completion",
+  "future_matches_allowed": true,
+  "physical_sampling_sync": false,
+  "cameras": {
+    "/dev/video0": {
+      "count": 3592,
+      "fps_count_per_60s": 59.86666666666667,
+      "sequence_missing": 0,
+      "error_flag_frames": 0,
+      "interval_ms": {
+        "n": 3591,
+        "median_ms": 16.697625,
+        "min_ms": 16.203542,
+        "max_ms": 17.192584,
+        "abs_p95_ms": 16.805542000000003
+      },
+      "dqbuf_minus_kernel_ms": {
+        "n": 3592,
+        "median_ms": 8.9244565,
+        "min_ms": 8.450059,
+        "max_ms": 9.264366,
+        "abs_p95_ms": 8.9953654
+      },
+      "to_imu": {
+        "0x51": {
+          "n": 3592,
+          "median_ms": -0.6111875,
+          "min_ms": -2.522042,
+          "max_ms": 2.534875,
+          "abs_p95_ms": 2.3634481
+        },
+        "0x52": {
+          "n": 3592,
+          "median_ms": -0.6111875,
+          "min_ms": -2.522042,
+          "max_ms": 2.534875,
+          "abs_p95_ms": 2.3634481
+        },
+        "0x53": {
+          "n": 3592,
+          "median_ms": -0.625042,
+          "min_ms": -3.051417,
+          "max_ms": 3.084084,
+          "abs_p95_ms": 2.3743996999999997
+        },
+        "0x54": {
+          "n": 3592,
+          "median_ms": -0.61425,
+          "min_ms": -2.527,
+          "max_ms": 2.513875,
+          "abs_p95_ms": 2.3641624999999995
+        }
+      }
+    },
+    "/dev/video11": {
+      "count": 3593,
+      "fps_count_per_60s": 59.88333333333333,
+      "sequence_missing": 0,
+      "error_flag_frames": 0,
+      "interval_ms": {
+        "n": 3592,
+        "median_ms": 16.698208,
+        "min_ms": 15.86725,
+        "max_ms": 17.897542,
+        "abs_p95_ms": 16.80638735
+      },
+      "dqbuf_minus_kernel_ms": {
+        "n": 3593,
+        "median_ms": 8.933827,
+        "min_ms": 8.437617,
+        "max_ms": 9.711327,
+        "abs_p95_ms": 9.0035814
+      },
+      "to_imu": {
+        "0x51": {
+          "n": 3593,
+          "median_ms": -0.59325,
+          "min_ms": -2.529042,
+          "max_ms": 2.52,
+          "abs_p95_ms": 2.3632004
+        },
+        "0x52": {
+          "n": 3593,
+          "median_ms": -0.59325,
+          "min_ms": -2.529042,
+          "max_ms": 2.52,
+          "abs_p95_ms": 2.3632004
+        },
+        "0x53": {
+          "n": 3593,
+          "median_ms": -0.595875,
+          "min_ms": -3.173041,
+          "max_ms": 3.168666,
+          "abs_p95_ms": 2.3976164
+        },
+        "0x54": {
+          "n": 3593,
+          "median_ms": -0.60025,
+          "min_ms": -2.517375,
+          "max_ms": 2.531375,
+          "abs_p95_ms": 2.3701998
+        }
+      }
+    }
+  },
+  "imu": {
+    "0x51": {
+      "count": 12025,
+      "hz_count_per_60s": 200.41666666666666,
+      "interval_ms": {
+        "n": 12024,
+        "median_ms": 4.988083,
+        "min_ms": 3.571458,
+        "max_ms": 6.398875,
+        "abs_p95_ms": 5.62282315
+      },
+      "gaps_over_7_5ms": 0
+    },
+    "0x52": {
+      "count": 12025,
+      "hz_count_per_60s": 200.41666666666666,
+      "interval_ms": {
+        "n": 12024,
+        "median_ms": 4.988083,
+        "min_ms": 3.571458,
+        "max_ms": 6.398875,
+        "abs_p95_ms": 5.62282315
+      },
+      "gaps_over_7_5ms": 0
+    },
+    "0x53": {
+      "count": 12025,
+      "hz_count_per_60s": 200.41666666666666,
+      "interval_ms": {
+        "n": 12024,
+        "median_ms": 4.988666,
+        "min_ms": 2.37125,
+        "max_ms": 7.581,
+        "abs_p95_ms": 5.824831349999999
+      },
+      "gaps_over_7_5ms": 1
+    },
+    "0x54": {
+      "count": 12025,
+      "hz_count_per_60s": 200.41666666666666,
+      "interval_ms": {
+        "n": 12024,
+        "median_ms": 4.988375,
+        "min_ms": 3.584875,
+        "max_ms": 6.293,
+        "abs_p95_ms": 5.610791
+      },
+      "gaps_over_7_5ms": 0
+    }
+  },
+  "camera_nearest_delta_ms": {
+    "n": 3592,
+    "median_ms": -4.307625,
+    "min_ms": -5.045542,
+    "max_ms": -3.748208,
+    "abs_p95_ms": 4.4378394
+  },
+  "input_sha256": "019351dd11308fc889ca5b35e981f5248f2d96674b1127e51c453b7e52f606bc"
+}

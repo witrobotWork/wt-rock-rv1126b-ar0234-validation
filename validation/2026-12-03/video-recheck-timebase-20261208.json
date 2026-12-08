@@ -1,0 +1,41 @@
+{
+  "review_date": "2026-12-08",
+  "videos": [
+    {
+      "file": "AR0234-camera0-1080p60-15sec.mp4",
+      "sha256": "a7e9dbe861823c905130be99c13557fa9a730d16a0f02aaab68c230e71b3e3dc",
+      "frames": 899,
+      "sizes": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "pts_span_seconds": 14.996,
+      "fps_first_to_last": 59.882635369431846,
+      "pts_nondecreasing": true,
+      "pts_equal_pairs": 0,
+      "container_duration_s": 15.012,
+      "decode_returncode": 0,
+      "decode_stderr": ""
+    },
+    {
+      "file": "AR0234-camera1-1080p60-15sec.mp4",
+      "sha256": "b57ba7eaa0d9cb4f54671ecb31b7572eb80a6f68b3e0e9b26650aefbe8b8fe63",
+      "frames": 899,
+      "sizes": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "pts_span_seconds": 14.996,
+      "fps_first_to_last": 59.882635369431846,
+      "pts_nondecreasing": true,
+      "pts_equal_pairs": 0,
+      "container_duration_s": 15.012,
+      "decode_returncode": 0,
+      "decode_stderr": ""
+    }
+  ]
+}
