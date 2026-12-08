@@ -25,7 +25,14 @@
 
 原始完整记录 `wt_sync_run62_20261207.jsonl` 保留在本地，不随仓库分发；其 SHA-256 为 `019351dd11308fc889ca5b35e981f5248f2d96674b1127e51c453b7e52f606bc`。仓库时间戳文件是明确标注的派生证据，不冒充原始文件；足以复算这里的相机帧数、序号及最近邻时间统计。
 
-## 2026-12-07：外触发检查与 STRB/JY931 波形
+## 2026-12-07 08:17：外触发试验中的 STRB 记录
+
+- [用户提供的截图](../media/2026-12-07/external-trigger-strb-081708.png)：08:17:08、1 MHz / 20 s，局部光标读数约 55 µs。
+- [原始 DSL](../validation/2026-12-07/trigger-strb-20261207-081708.dsl)：SHA-256 `bbbdeade0d838383a51434719fcdbd8fe0e2faff7df5ce7685357b0e32def81f`。
+- [既有波形分析摘要](../validation/2026-12-07/trigger-strb-20261207-081708.json)：两路 STRB 各 999 个上升沿，约 49.9625 Hz；Channel 3 为 18 个约 1 Hz / 5 ms 脉冲，每个完整脉冲间隔有 49～50 个 STRB。该摘要来自本地保存的 `analyzer-20261207-081708/analysis.json`，本次核对文件头并归档，未将其称为重新解码原始 DSL。
+- [板端阶段结果](../validation/2026-12-07/trigger-result-081701.json)、[帧日志复算摘要](../validation/2026-12-07/external-trigger-camera-counters-081701.json)：1 Hz 阶段 31.04 s 各 1551 帧；区别于晚间 21.04 s 各 1053 帧的检查。
+
+## 2026-12-07 晚间：外触发检查与 STRB/JY931 波形
 
 | 文件 | 内容 |
 | --- | --- |

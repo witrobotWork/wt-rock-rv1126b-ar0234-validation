@@ -1,0 +1,63 @@
+{
+  "stages": [
+    {
+      "stage": "pwm_off_before",
+      "configured_pwm_hz": 0,
+      "pulse_width_ns": 0,
+      "seconds": 3.050565125999981,
+      "start_monotonic_seconds": 341.617702329,
+      "end_monotonic_seconds": 344.668267455,
+      "frames": [
+        152,
+        152
+      ],
+      "enabled_state_evidence": {
+        "pwm": "platform/21010000.pwm, 1 PWM device\n pwm-0   (sysfs               ): requested enabled period: 1000000000 ns duty: 0 ns polarity: normal\n\nplatform/20e30000.pwm, 1 PWM device\n pwm-0   (backlight           ): requested period: 25000 ns duty: 0 ns polarity: normal\n\nplatform/20e00000.pwm, 1 PWM device\n pwm-0   (vdd-npu             ): requested enabled period: 25000 ns duty: 10750 ns polarity: inverse\n",
+        "pinmux": [
+          "pin 177 (gpio5-17): 21010000.pwm (GPIO UNCLAIMED) function wt-j6-test group pwm3m1-ch1-pins"
+        ],
+        "clocks": [
+          "    clk_rc_pwm3                      0       0        0        24000000    0          0     50000      N      deviceless                      no_connection_id         ",
+          "    clk_osc_pwm3                     0       0        0        24000000    0          0     50000      N      deviceless                      no_connection_id         ",
+          "                clk_pwm3             1       1        0        98304000    0          0     50000      Y                  21010000.pwm                    pwm                      ",
+          "                   pclk_pwm3         0       1        0        98304000    0          0     50000      N                     21010000.pwm                    pclk                     "
+        ]
+      }
+    },
+    {
+      "stage": "pwm_1hz",
+      "configured_pwm_hz": 1,
+      "pulse_width_ns": 5000000,
+      "seconds": 31.041395639999962,
+      "start_monotonic_seconds": 344.890830997,
+      "end_monotonic_seconds": 375.932226637,
+      "frames": [
+        1551,
+        1551
+      ],
+      "enabled_state_evidence": {
+        "pwm": "platform/21010000.pwm, 1 PWM device\n pwm-0   (sysfs               ): requested enabled period: 1000000000 ns duty: 5000000 ns polarity: normal\n\nplatform/20e30000.pwm, 1 PWM device\n pwm-0   (backlight           ): requested period: 25000 ns duty: 0 ns polarity: normal\n\nplatform/20e00000.pwm, 1 PWM device\n pwm-0   (vdd-npu             ): requested enabled period: 25000 ns duty: 10750 ns polarity: inverse\n",
+        "pinmux": [
+          "pin 177 (gpio5-17): 21010000.pwm (GPIO UNCLAIMED) function wt-j6-test group pwm3m1-ch1-pins"
+        ],
+        "clocks": [
+          "    clk_rc_pwm3                      0       0        0        24000000    0          0     50000      N      deviceless                      no_connection_id         ",
+          "    clk_osc_pwm3                     0       0        0        24000000    0          0     50000      N      deviceless                      no_connection_id         ",
+          "                clk_pwm3             1       1        0        98304000    0          0     50000      Y                  21010000.pwm                    pwm                      ",
+          "                   pclk_pwm3         0       1        0        98304000    0          0     50000      N                     21010000.pwm                    pclk                     "
+        ]
+      }
+    }
+  ],
+  "failure": "AssertionError('Dual-camera frame counts do not follow 1Hz; higher-rate stages skipped')",
+  "pwm_disabled_after_test": true,
+  "camera_exit_codes": [
+    0,
+    0
+  ],
+  "pulse_voltage_compatibility": "User confirmed 3.3V TRG support",
+  "pulse_width_is_trial_value": true,
+  "actual_trigger_edges_not_measured": true,
+  "hardware_imu_sampling_sync_tested": false,
+  "archive_note": "Source test result for the 2026-12-07 08:17 trigger/STRB capture. Unrelated network/kernel dmesg removed; PWM stage, frame counts, and failure preserved."
+}

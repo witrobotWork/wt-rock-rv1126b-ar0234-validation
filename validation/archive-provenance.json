@@ -42,6 +42,18 @@
       "source_name": "RESULTS.md",
       "original_sha256": "cac72cc24aa23f33f98fb9e4521d3d9475155205b32915e4d671ad684cdb0e9b",
       "change": "Report copied with table spacing and archive-relative links; updated distribution status; numerical results unchanged"
+    },
+    {
+      "file": "validation/2026-12-07/trigger-strb-20261207-081708.json",
+      "source_name": "analyzer-20261207-081708/analysis.json",
+      "original_sha256": "a2f82e464aca903855af06c9fdfbf9b4762baaa0e9202533cf8112be090643ac",
+      "change": "Archived existing channel/edge statistics with portable names and explicit interpretation; DSL header checked, raw waveform not independently re-decoded in this update."
+    },
+    {
+      "file": "validation/2026-12-07/trigger-result-081701.json",
+      "source_name": "physical-trigger-20261207-081701/result.json",
+      "original_sha256": "1cb6d0b6990eefcdea2d57593a6afc4411840c4a86badbef12b06b9a596a6b31",
+      "change": "Removed unrelated dmesg; original software flag about no analyzer edges is preserved as historical script scope, supplemented by separate analyzer capture."
     }
   ],
   "timestamp_derivative": {

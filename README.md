@@ -13,7 +13,8 @@ WT-Rock / RV1126B 双路 DECXIN-3478V1 / AR0234 测试数据与离线分析代�
 | 双路 RAW | 2026-12-07，1920×1200 BA10；60 s，3592 / 3593 帧，59.8667 / 59.8833 fps；序号跳号与 V4L2 ERROR 标记均为 0 |
 | 双路视频 | 2026-12-03，每路 1920×1080，899 帧，首末 PTS 跨度 14.996 s，约 59.8826 fps，完整解码通过 |
 | 双路 STRB | 2026-12-07，20 MHz，193 对上升沿；D1−D0 中位数 407.4 µs，范围 350.4～7931.25 µs；本轮未生成外部触发 |
-| 外触发检查 | 1 Hz 配置阶段约 21.04 s，两路各 1053 帧，未按 1 Hz 回帧；实际 TRG 边沿未测，此次检查未通过 |
+| 08:17 外触发与 STRB | 1 MHz / 20 s 波形中已记录约 1 Hz、5 ms 触发候选脉冲及两路约 50 Hz STRB；两路各 999 个上升沿，Channel 2−1 中位数 78 µs，范围 −300～284 µs；截图约 55 µs 是局部光标读数 |
+| 一触发一帧检查 | 08:17 板端 31.04 s 两路各 1551 帧，约 49.97 fps，未跟随 1 Hz 出帧；18:08 另一轮 21.04 s 各 1053 帧。同日早间已有独立触发波形记录，不应概括为“从未测过 TRG 边沿” |
 | JY901S 软件事件关联 | 0x51 中位数 −611.19 / −593.25 µs，绝对差 P95 2363.45 / 2363.20 µs；DQBUF 完成减最近 UART read 完成 |
 | JY931 / STRB 事件关联 | 0x52 中位数 +10.65 / −27.10 µs，绝对差 P95 466.05 / 462.97 µs；STRB 上升沿减最近 UART 报文发送起点 |
 
@@ -75,6 +76,12 @@ python -I scripts/verify_videos.py media/2026-12-03 --output video-result.json
 ![双路 STRB 与 JY931 TX](media/2026-12-07/ar0234-strb-waveform.png)
 
 2026-12-07 18:33:55：D0/D1 为相机 STRB，D2 为 JY931 TX；5 s、20 MHz。数值来自 [逐次边沿 CSV](validation/2026-12-07/strb-rising-pairs.csv) 和 [统计 JSON](validation/2026-12-07/strb-analysis.json)，完整记录见 [原始 DSL](validation/2026-12-07/DSLogic-U2Basic-la-261207-183355.dsl)。
+
+### 08:17 外触发试验记录
+
+![08:17 外触发试验中的双路 STRB](media/2026-12-07/external-trigger-strb-081708.png)
+
+2026-12-07 08:17:08，1 MHz / 20 s。截图显示的是双路 STRB 局部边沿；完整原文件还记录了 Channel 3 的约 1 Hz 触发候选脉冲。[原始 DSL](validation/2026-12-07/trigger-strb-20261207-081708.dsl) · [波形统计](validation/2026-12-07/trigger-strb-20261207-081708.json) · [板端计数](validation/2026-12-07/external-trigger-camera-counters-081701.json)。触发脉冲被观测到与相机按每脉冲出一帧是两个不同判据，详见 [触发测试](docs/TRIGGER.md)。
 
 ## 二次开发与参考工程
 

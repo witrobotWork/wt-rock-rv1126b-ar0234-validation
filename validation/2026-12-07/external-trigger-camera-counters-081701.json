@@ -1,0 +1,21 @@
+{
+  "capture_date": "2026-12-07",
+  "capture_session": "physical-trigger-20261207-081701",
+  "trigger_test_source": "result.json",
+  "trigger_test_source_sha256": "1cb6d0b6990eefcdea2d57593a6afc4411840c4a86badbef12b06b9a596a6b31",
+  "stage": "pwm_1hz",
+  "configured_duration_s": 31.041395639999962,
+  "configured_pwm_hz": 1,
+  "configured_high_pulse_width_ns": 5000000,
+  "pwm_polarity": "normal",
+  "frames": [
+    {"stream": "capture-0", "frames": 1551, "fps": 49.96553692326193, "sequence_start": 167, "sequence_end": 1717, "sequence_gaps": 0, "median_interval_ms": 20.01081250000425},
+    {"stream": "capture-1", "frames": 1551, "fps": 49.96553692326193, "sequence_start": 167, "sequence_end": 1717, "sequence_gaps": 0, "median_interval_ms": 20.012416500009067}
+  ],
+  "source_sha256": {
+    "result.json": "1cb6d0b6990eefcdea2d57593a6afc4411840c4a86badbef12b06b9a596a6b31",
+    "camera0.jsonl": "fd561d523580b0e4e6d050d7768abb97629bc0b5d3415ba9fd155d0aa50c724a",
+    "camera1.jsonl": "492e6d57c2575ce0030970ef0299acab48ae7b5eecf7c950b9e1ec8cdc974bb0"
+  },
+  "summary": "Both streams delivered about 50 frames/s during a 1Hz PWM-configured stage, rather than one frame per configured trigger pulse. Frame sequences were continuous."
+}

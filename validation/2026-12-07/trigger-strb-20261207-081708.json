@@ -1,0 +1,59 @@
+{
+  "source_capture": "trigger-strb-20261207-081708.dsl",
+  "sample_rate_hz": 1000000,
+  "sample_interval_us": 1.0,
+  "duration_s": 20.000768,
+  "channels": [
+    {
+      "channel": 1,
+      "signal": "camera STRB probe 1",
+      "rises": 999,
+      "falls": 999,
+      "median_hz": 49.96252810392206,
+      "median_high_ms": 6.155,
+      "median_low_ms": 13.86,
+      "first_rise_s": 0.009066,
+      "last_rise_s": 19.984153
+    },
+    {
+      "channel": 2,
+      "signal": "camera STRB probe 2",
+      "rises": 999,
+      "falls": 999,
+      "median_hz": 49.96252810392206,
+      "median_high_ms": 6.155,
+      "median_low_ms": 13.8595,
+      "first_rise_s": 0.009214,
+      "last_rise_s": 19.984376
+    },
+    {
+      "channel": 3,
+      "signal": "trigger/PWM probe",
+      "rises": 18,
+      "falls": 18,
+      "median_hz": 0.9999580017639259,
+      "median_high_ms": 5.0,
+      "median_low_ms": 995.041,
+      "first_rise_s": 2.237203,
+      "last_rise_s": 19.237911
+    }
+  ],
+  "strb_channel_2_minus_channel_1_us": {
+    "pairs": 999,
+    "minimum": -300.0,
+    "median": 78.0,
+    "maximum": 284.0,
+    "standard_deviation": 45.59627310671699
+  },
+  "strb_rises_between_trigger_rises": {
+    "channel_1": [50, 50, 50, 50, 50, 50, 50, 49, 50, 50, 50, 50, 50, 50, 50, 50, 50],
+    "channel_2": [50, 50, 50, 50, 50, 50, 50, 49, 50, 50, 50, 50, 50, 50, 50, 50, 50]
+  },
+  "interpretation": "A 1Hz trigger-like pulse train and two approximately 50Hz STRB trains are all visible. Each 1Hz interval contains about 49-50 STRB rises. This records the electrical waveforms at the analyzer probes; it does not prove that each pulse reached or triggered the sensor input.",
+  "not_proven": [
+    "one image frame per trigger pulse",
+    "trigger voltage/polarity at the sensor pad",
+    "exposure-time synchronization",
+    "a trigger-to-exposure delay of 55us"
+  ]
+}
