@@ -1,0 +1,11 @@
+{
+  "checks_passed": [
+    "no private key or network-token patterns in reviewed configuration/runtime text",
+    "all password hashes locked",
+    "SSH host keys absent; firstboot regeneration enabled",
+    "SC profile preserved",
+    "SC kernel module present"
+  ],
+  "sc_module_count": 1,
+  "new_image_flash_tested": false
+}

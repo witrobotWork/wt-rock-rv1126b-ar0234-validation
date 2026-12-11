@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "status": "OFFLINE_PACK_PASS_NOT_FLASHED",
+  "signature": "UNSIGNED",
+  "base_components": {
+    "package-file": "7fd905ba36b370b471d8dfe6fe2dd9eed90bc34516fe620602a15666ff25af3f",
+    "parameter.txt": "0190646ec96d2f027e6088fa29eac6174c41c5ea7fc435f3b6db7872dd0d9415",
+    "MiniLoaderAll.bin": "3056a96fba1f73928fae78b53c0b11df9fd79e563c56e47704ff37d517238dea",
+    "uboot.img": "08b4641d9d80025fccc1293493eef3e928c4a92e19f622e3e9540f1c4064ee4d",
+    "boot.img": "6b3f3dd51ee55a50d31dbd083a15529b0656b37ea957e8078f2474c38cf00637",
+    "recovery.img": "099c95b5974942aa32d15432a0a3126317d88eded83d50d81946fad051c49446",
+    "rootfs.img": "f656ddcc7a800e3341b0398d1a449e586cd98e2be85a53e3ee59b6aafe96754b",
+    "oem.img": "6ca2b57da2edc72f3b60b3ae67f8dbe6a49549de1c2e1633158662696aa3b3e2",
+    "userdata.img": "dcfcaf496b66e51c5bc82120566ef7c744f38ad49622e7007f17316b5e02b159"
+  },
+  "actual_board_flashed": false,
+  "ap_credentials_added": false,
+  "spi_policy": "No SPI change unless a separately reviewed --boot is explicitly supplied; J6 safety gate still applies.",
+  "input_components": {
+    "package-file": "7fd905ba36b370b471d8dfe6fe2dd9eed90bc34516fe620602a15666ff25af3f",
+    "parameter.txt": "0190646ec96d2f027e6088fa29eac6174c41c5ea7fc435f3b6db7872dd0d9415",
+    "MiniLoaderAll.bin": "3056a96fba1f73928fae78b53c0b11df9fd79e563c56e47704ff37d517238dea",
+    "uboot.img": "08b4641d9d80025fccc1293493eef3e928c4a92e19f622e3e9540f1c4064ee4d",
+    "boot.img": "6b3f3dd51ee55a50d31dbd083a15529b0656b37ea957e8078f2474c38cf00637",
+    "recovery.img": "099c95b5974942aa32d15432a0a3126317d88eded83d50d81946fad051c49446",
+    "rootfs.img": "f656ddcc7a800e3341b0398d1a449e586cd98e2be85a53e3ee59b6aafe96754b",
+    "oem.img": "6ca2b57da2edc72f3b60b3ae67f8dbe6a49549de1c2e1633158662696aa3b3e2",
+    "userdata.img": "dcfcaf496b66e51c5bc82120566ef7c744f38ad49622e7007f17316b5e02b159"
+  },
+  "changed_components": [],
+  "boot_replaced": false,
+  "image": "WT-Rock-RV1126B-DUALSC-SNAPSHOT-20261211-PUBLIC-CANDIDATE-UNSIGNED.img",
+  "bytes": 2020756042,
+  "sha256": "5c0e850c7116a4907ac7a8ad5e64d854cbdd45971a87d2994ea34223caa7b18b",
+  "original_components_unchanged": true,
+  "rootfs_e2fsck_pass": true,
+  "vendor_pack_unpack_pass": true,
+  "rkfw_md5_pass": true,
+  "independent_components_fit_hashes_and_partition_bounds_pass": true,
+  "customer_accepted": false
+}

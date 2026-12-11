@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-11T03:51:50.373572+00:00",
+  "image": {
+    "file": "WT-Rock-RV1126B-DUALSC-SNAPSHOT-20261211-PUBLIC-CANDIDATE-UNSIGNED.img",
+    "type": "RKFW/F011",
+    "size_bytes": 2020756042,
+    "sha256": "5c0e850c7116a4907ac7a8ad5e64d854cbdd45971a87d2994ea34223caa7b18b"
+  },
+  "afp_log": {
+    "file": "afptool-pack.log",
+    "sha256": "6f220c04aaf731c5eb1368c09ed690cfba09478380c8b92901729cc43d99c8fb"
+  },
+  "target_size_bytes": 7818182656,
+  "limitations": [
+    "Vendor RKFW MD5, RKAF CRC and PARM CRC trailers are not verified.",
+    "FIT signature nodes are preserved, not cryptographically verified.",
+    "Vendor FIT digest nodes are not interpreted; FIT hash nodes are verified.",
+    "No mounting, filesystem consistency check, trusted provenance or bootability test.",
+    "Target capacity is user-supplied; GPT calculation reserves 33 final sectors."
+  ],
+  "rkfw": {
+    "loader_offset": 102,
+    "loader_size": 451008,
+    "firmware_offset": 451110,
+    "firmware_size": 2020304900,
+    "trailer_type": "MD5_text_unverified"
+  },
+  "rkaf": {
+    "type": "RKAF",
+    "entries": 9,
+    "crc_footer_bytes": 4,
+    "crc_verified": false
+  },
+  "partitions": {
+    "uboot": {
+      "start_bytes": 8388608,
+      "size_bytes": 4194304,
+      "grow": false
+    },
+    "boot": {
+      "start_bytes": 16777216,
+      "size_bytes": 67108864,
+      "grow": false
+    },
+    "recovery": {
+      "start_bytes": 83886080,
+      "size_bytes": 134217728,
+      "grow": false
+    },
+    "rootfs": {
+      "start_bytes": 251658240,
+      "size_bytes": 6442450944,
+      "grow": false
+    },
+    "oem": {
+      "start_bytes": 6694109184,
+      "size_bytes": 134217728,
+      "grow": false
+    },
+    "userdata": {
+      "start_bytes": 6828326912,
+      "size_bytes": 989838848,
+      "grow": true
+    }
+  },
+  "components": [
+    {
+      "file": "package-file",
+      "type": "package-file",
+      "offset_in_rkaf": 2048,
+      "stored_size_bytes": 219,
+      "payload_size_bytes": 219,
+      "payload_sha256": "7fd905ba36b370b471d8dfe6fe2dd9eed90bc34516fe620602a15666ff25af3f",
+      "expected_sha256": "7fd905ba36b370b471d8dfe6fe2dd9eed90bc34516fe620602a15666ff25af3f",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 65536
+    },
+    {
+      "file": "parameter.txt",
+      "type": "parameter",
+      "offset_in_rkaf": 4096,
+      "stored_size_bytes": 553,
+      "payload_size_bytes": 541,
+      "payload_sha256": "0190646ec96d2f027e6088fa29eac6174c41c5ea7fc435f3b6db7872dd0d9415",
+      "expected_sha256": "0190646ec96d2f027e6088fa29eac6174c41c5ea7fc435f3b6db7872dd0d9415",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 65536,
+      "wrapper": {
+        "type": "PARM",
+        "header_bytes": 8,
+        "footer_bytes": 4,
+        "crc_verified": false
+      }
+    },
+    {
+      "file": "MiniLoaderAll.bin",
+      "type": "bootloader",
+      "offset_in_rkaf": 6144,
+      "stored_size_bytes": 451008,
+      "payload_size_bytes": 451008,
+      "payload_sha256": "3056a96fba1f73928fae78b53c0b11df9fd79e563c56e47704ff37d517238dea",
+      "expected_sha256": "3056a96fba1f73928fae78b53c0b11df9fd79e563c56e47704ff37d517238dea",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 16777216
+    },
+    {
+      "file": "uboot.img",
+      "type": "uboot",
+      "offset_in_rkaf": 458752,
+      "stored_size_bytes": 4194304,
+      "payload_size_bytes": 4194304,
+      "payload_sha256": "08b4641d9d80025fccc1293493eef3e928c4a92e19f622e3e9540f1c4064ee4d",
+      "expected_sha256": "08b4641d9d80025fccc1293493eef3e928c4a92e19f622e3e9540f1c4064ee4d",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 4194304,
+      "fits": [
+        {
+          "type": "FIT",
+          "fdt_size_bytes": 2560,
+          "images": [
+            {
+              "type": "external",
+              "offset": 4608,
+              "size_bytes": 356462,
+              "sha256": "c61ac74fbd05bd85e30a5736f2817cc79e438d6215b6feaf49bc605d920104e1",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 361472,
+              "size_bytes": 34644,
+              "sha256": "722e2478ad8dc714acb155f1fa7f9d519c58b4066b41cad412bbb051ecf9e50c",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 396288,
+              "size_bytes": 8192,
+              "sha256": "8736494db579a3e6fcce3be9666f40885e99cc0775c66042736b2b1d70564942",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 404480,
+              "size_bytes": 6764,
+              "sha256": "99ae0d9a536c7775287f109e1c3b8f9564d7211638350ffb5f824b16041e04df",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 411648,
+              "size_bytes": 4096,
+              "sha256": "8cb1ae2802d90197b9d860fbbca838237a7e67b00d220f9ac3970c4af8e1eb7c",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 415744,
+              "size_bytes": 7441,
+              "sha256": "67c45d69f2cf631eb4bdfb9c71d86084bc87e549c4c3c14dd95a1502d96cb1da",
+              "sha256_hash_nodes_verified": 1
+            }
+          ],
+          "has_signature_nodes": true,
+          "signature_nodes": 1,
+          "signature_values_present": 0,
+          "signature_status": "preserved_not_verified",
+          "vendor_digest_nodes_not_verified": 2,
+          "offset_in_component": 0
+        },
+        {
+          "type": "FIT",
+          "fdt_size_bytes": 2560,
+          "images": [
+            {
+              "type": "external",
+              "offset": 4608,
+              "size_bytes": 356462,
+              "sha256": "c61ac74fbd05bd85e30a5736f2817cc79e438d6215b6feaf49bc605d920104e1",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 361472,
+              "size_bytes": 34644,
+              "sha256": "722e2478ad8dc714acb155f1fa7f9d519c58b4066b41cad412bbb051ecf9e50c",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 396288,
+              "size_bytes": 8192,
+              "sha256": "8736494db579a3e6fcce3be9666f40885e99cc0775c66042736b2b1d70564942",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 404480,
+              "size_bytes": 6764,
+              "sha256": "99ae0d9a536c7775287f109e1c3b8f9564d7211638350ffb5f824b16041e04df",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 411648,
+              "size_bytes": 4096,
+              "sha256": "8cb1ae2802d90197b9d860fbbca838237a7e67b00d220f9ac3970c4af8e1eb7c",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 415744,
+              "size_bytes": 7441,
+              "sha256": "67c45d69f2cf631eb4bdfb9c71d86084bc87e549c4c3c14dd95a1502d96cb1da",
+              "sha256_hash_nodes_verified": 1
+            }
+          ],
+          "has_signature_nodes": true,
+          "signature_nodes": 1,
+          "signature_values_present": 0,
+          "signature_status": "preserved_not_verified",
+          "vendor_digest_nodes_not_verified": 2,
+          "offset_in_component": 2097152
+        }
+      ]
+    },
+    {
+      "file": "boot.img",
+      "type": "boot",
+      "offset_in_rkaf": 4653056,
+      "stored_size_bytes": 40636416,
+      "payload_size_bytes": 40636416,
+      "payload_sha256": "6b3f3dd51ee55a50d31dbd083a15529b0656b37ea957e8078f2474c38cf00637",
+      "expected_sha256": "6b3f3dd51ee55a50d31dbd083a15529b0656b37ea957e8078f2474c38cf00637",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 67108864,
+      "fits": [
+        {
+          "type": "FIT",
+          "fdt_size_bytes": 1088,
+          "images": [
+            {
+              "type": "external",
+              "offset": 4096,
+              "size_bytes": 188909,
+              "sha256": "5048cf0a07d7335f2d802110372be5755ff4e0d125dcbe0b7dca0fc3e817346b",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 193008,
+              "size_bytes": 39373312,
+              "sha256": "71af06291faa5ce38cd9945186cfe7f03e4906ec954494af35f080b8f1b94cca",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 39566320,
+              "size_bytes": 599040,
+              "sha256": "2b7a8849bf2f5bc765e44d88c507eb3f61bb7e2381a1d13bf1fbe94b60cc7da0",
+              "sha256_hash_nodes_verified": 1
+            }
+          ],
+          "has_signature_nodes": false,
+          "signature_nodes": 0,
+          "signature_values_present": 0,
+          "signature_status": "absent",
+          "vendor_digest_nodes_not_verified": 0,
+          "offset_in_component": 0
+        }
+      ]
+    },
+    {
+      "file": "recovery.img",
+      "type": "recovery",
+      "offset_in_rkaf": 45289472,
+      "stored_size_bytes": 29624320,
+      "payload_size_bytes": 29624320,
+      "payload_sha256": "099c95b5974942aa32d15432a0a3126317d88eded83d50d81946fad051c49446",
+      "expected_sha256": "099c95b5974942aa32d15432a0a3126317d88eded83d50d81946fad051c49446",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 134217728,
+      "fits": [
+        {
+          "type": "FIT",
+          "fdt_size_bytes": 2048,
+          "images": [
+            {
+              "type": "external",
+              "offset": 2048,
+              "size_bytes": 72586,
+              "sha256": "dd4a7e39ac7f398847b38504b46a4fdd29eb6f8556af8be92217126cf201314b",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 74752,
+              "size_bytes": 17025032,
+              "sha256": "3d5de6c1b752984638bc197130b0510be4d88aba83b72d6cae06c854bf195e61",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 17100288,
+              "size_bytes": 12411882,
+              "sha256": "4dbdbb8cf2096cf4d4fc522e4be2c1dfcf3f3edd45b3da4d384a8d306da38074",
+              "sha256_hash_nodes_verified": 1
+            },
+            {
+              "type": "external",
+              "offset": 29512192,
+              "size_bytes": 110592,
+              "sha256": "7647393c08d06c3c138b83d4d8ddbc300798966787c4c9973eb36c1c717a5b2f",
+              "sha256_hash_nodes_verified": 1
+            }
+          ],
+          "has_signature_nodes": true,
+          "signature_nodes": 1,
+          "signature_values_present": 0,
+          "signature_status": "preserved_not_verified",
+          "vendor_digest_nodes_not_verified": 0,
+          "offset_in_component": 0
+        }
+      ]
+    },
+    {
+      "file": "rootfs.img",
+      "type": "rootfs",
+      "offset_in_rkaf": 74913792,
+      "stored_size_bytes": 1918820352,
+      "payload_size_bytes": 1918820352,
+      "payload_sha256": "f656ddcc7a800e3341b0398d1a449e586cd98e2be85a53e3ee59b6aafe96754b",
+      "expected_sha256": "f656ddcc7a800e3341b0398d1a449e586cd98e2be85a53e3ee59b6aafe96754b",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 6442450944,
+      "filesystem": {
+        "type": "ext4",
+        "superblock_offset_bytes": 1024,
+        "magic": "0xef53",
+        "block_size_bytes": 4096,
+        "blocks": 468462,
+        "blocks_lo": 468462,
+        "blocks_hi": 0,
+        "feature_incompat": 8898,
+        "filesystem_size_bytes": 1918820352,
+        "image_size_bytes": 1918820352,
+        "partition_size_bytes": 6442450944,
+        "partition_bound_status": "verified"
+      }
+    },
+    {
+      "file": "oem.img",
+      "type": "oem",
+      "offset_in_rkaf": 1993734144,
+      "stored_size_bytes": 18182144,
+      "payload_size_bytes": 18182144,
+      "payload_sha256": "6ca2b57da2edc72f3b60b3ae67f8dbe6a49549de1c2e1633158662696aa3b3e2",
+      "expected_sha256": "6ca2b57da2edc72f3b60b3ae67f8dbe6a49549de1c2e1633158662696aa3b3e2",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 134217728,
+      "filesystem": {
+        "type": "ext4",
+        "superblock_offset_bytes": 1024,
+        "magic": "0xef53",
+        "block_size_bytes": 4096,
+        "blocks": 4439,
+        "blocks_lo": 4439,
+        "blocks_hi": 0,
+        "feature_incompat": 8898,
+        "filesystem_size_bytes": 18182144,
+        "image_size_bytes": 18182144,
+        "partition_size_bytes": 134217728,
+        "partition_bound_status": "verified"
+      }
+    },
+    {
+      "file": "userdata.img",
+      "type": "userdata",
+      "offset_in_rkaf": 2011916288,
+      "stored_size_bytes": 8388608,
+      "payload_size_bytes": 8388608,
+      "payload_sha256": "dcfcaf496b66e51c5bc82120566ef7c744f38ad49622e7007f17316b5e02b159",
+      "expected_sha256": "dcfcaf496b66e51c5bc82120566ef7c744f38ad49622e7007f17316b5e02b159",
+      "byte_for_byte_match": true,
+      "component_limit_bytes": 4294967295,
+      "filesystem": {
+        "type": "ext4",
+        "superblock_offset_bytes": 1024,
+        "magic": "0xef53",
+        "block_size_bytes": 4096,
+        "blocks": 2048,
+        "blocks_lo": 2048,
+        "blocks_hi": 0,
+        "feature_incompat": 8898,
+        "filesystem_size_bytes": 8388608,
+        "image_size_bytes": 8388608,
+        "partition_size_bytes": 989838848,
+        "partition_bound_status": "verified"
+      }
+    }
+  ],
+  "loader": {
+    "file": "MiniLoaderAll.bin",
+    "type": "RKFW_loader",
+    "size_bytes": 451008,
+    "sha256": "3056a96fba1f73928fae78b53c0b11df9fd79e563c56e47704ff37d517238dea"
+  },
+  "package_integrity": "PASS",
+  "target_partition_bounds": "PASS",
+  "status": "PASS"
+}

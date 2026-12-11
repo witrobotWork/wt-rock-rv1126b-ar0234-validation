@@ -1,0 +1,116 @@
+{
+  "board": "RV1126B-COREPCB V10",
+  "camera_pair": "SC233HGS",
+  "limits": {
+    "gamma": "unchanged fixed ISP35 curve",
+    "sensor_writes": false,
+    "sensor_exposure_rows": {
+      "camera0": 1024,
+      "camera1": 1024
+    },
+    "reboot": false,
+    "new_preview_window": false,
+    "simultaneous_cameras": true
+  },
+  "patch_measurement": {
+    "coordinate_space": "1920x1080 RGB-converted capture",
+    "roi_xywh": [200, 150, 400, 300],
+    "note": "The card/camera orientation changed between runs; ratios are indicative only, not a final calibrated comparison."
+  },
+  "runs": [
+    {
+      "name": "baseline-unit",
+      "gains": {
+        "camera0": [256, 256, 256],
+        "camera1": [256, 256, 256]
+      },
+      "reopen_rounds_completed": 1,
+      "duration_s": 27,
+      "capture": {
+        "camera0": {
+          "frames": 1620,
+          "sequence_gaps": 0,
+          "buffer_errors": 0,
+          "timestamp_fps": 60.002111
+        },
+        "camera1": {
+          "frames": 1620,
+          "sequence_gaps": 0,
+          "buffer_errors": 0,
+          "timestamp_fps": 60.002574
+        }
+      },
+      "patch_rgb": {
+        "camera0": [90.8, 109.0, 91.1],
+        "camera1": [92.0, 111.0, 91.7]
+      },
+      "patch_r_over_g_b_over_g": {
+        "camera0": [0.8329, 0.8351],
+        "camera1": [0.8287, 0.8265]
+      }
+    },
+    {
+      "name": "trial-312-313",
+      "gains": {
+        "camera0": [312, 256, 312],
+        "camera1": [313, 256, 315]
+      },
+      "reopen_rounds_completed": 1,
+      "duration_s": 27,
+      "capture": {
+        "camera0": {
+          "frames": 1620,
+          "sequence_gaps": 0,
+          "buffer_errors": 0,
+          "timestamp_fps": 60.002113
+        },
+        "camera1": {
+          "frames": 1620,
+          "sequence_gaps": 0,
+          "buffer_errors": 0,
+          "timestamp_fps": 60.002700
+        }
+      },
+      "patch_rgb": {
+        "camera0": [99.8, 106.5, 98.6],
+        "camera1": [94.9, 98.7, 93.4]
+      },
+      "patch_r_over_g_b_over_g": {
+        "camera0": [0.9371, 0.9257],
+        "camera1": [0.9617, 0.9457]
+      }
+    },
+    {
+      "name": "trial-344-341",
+      "gains": {
+        "camera0": [344, 256, 345],
+        "camera1": [341, 256, 344]
+      },
+      "reopen_rounds_completed": 1,
+      "duration_s": 27,
+      "capture": {
+        "camera0": {
+          "frames": 1620,
+          "sequence_gaps": 0,
+          "buffer_errors": 0,
+          "timestamp_fps": 60.002120
+        },
+        "camera1": {
+          "frames": 1620,
+          "sequence_gaps": 0,
+          "buffer_errors": 0,
+          "timestamp_fps": 60.002556
+        }
+      },
+      "patch_rgb": {
+        "camera0": [121.2, 129.6, 121.5],
+        "camera1": [98.4, 95.1, 93.1]
+      },
+      "patch_r_over_g_b_over_g": {
+        "camera0": [0.9347, 0.9371],
+        "camera1": [1.0346, 0.9789]
+      }
+    }
+  ],
+  "conclusion": "The trials show that separate ISP gains can reduce the green bias, but the neutral-card/camera orientation shifted between runs. The current gains are experimental only, no default was saved, and a repeated fixed-target calibration is still required."
+}

@@ -1,0 +1,11 @@
+{
+  "camera_driver_build": "SC233HGS-v3-4LANE60-VTS2500-20261201-TEST",
+  "transient_isp_gains": "Not active or recovered; historical trials retained separately",
+  "kernel": "6.1.141",
+  "snapshot_date": "2026-12-11",
+  "camera_profile": "dual-sc233hgs-freerun-test",
+  "image_build": "WT-Rock-RV1126B-AR60-COLOR-20261203-CANDIDATE-UNSIGNED",
+  "sensor_exposure_rows": 1024,
+  "new_image_flashed": false,
+  "capture_process_running": false
+}

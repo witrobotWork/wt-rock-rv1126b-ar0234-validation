@@ -1,0 +1,38 @@
+[
+  {
+    "partition": "uboot",
+    "start": 16384,
+    "partition_bytes": 4194304,
+    "image_bytes": 4194304
+  },
+  {
+    "partition": "boot",
+    "start": 32768,
+    "partition_bytes": 67108864,
+    "image_bytes": 40636416
+  },
+  {
+    "partition": "recovery",
+    "start": 163840,
+    "partition_bytes": 134217728,
+    "image_bytes": 29624320
+  },
+  {
+    "partition": "rootfs",
+    "start": 491520,
+    "partition_bytes": 6442450944,
+    "image_bytes": 1918820352
+  },
+  {
+    "partition": "oem",
+    "start": 13074432,
+    "partition_bytes": 134217728,
+    "image_bytes": 18182144
+  },
+  {
+    "partition": "userdata",
+    "start": 13336576,
+    "partition_bytes": 989838848,
+    "image_bytes": 8388608
+  }
+]

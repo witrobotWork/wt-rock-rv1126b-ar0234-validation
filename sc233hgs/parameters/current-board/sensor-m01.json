@@ -1,0 +1,53 @@
+{
+  "ok": true,
+  "node": "/dev/v4l-subdev4",
+  "name": "m01_b_sc233hgs 1-0030",
+  "width": 1920,
+  "height": 1200,
+  "controls": {
+    "exposure": {
+      "available": true,
+      "value": 1024,
+      "min": 1,
+      "max": 2436,
+      "step": 1,
+      "flags": 0,
+      "writable": true
+    },
+    "analogue_gain": {
+      "available": false
+    },
+    "gain": {
+      "available": false
+    },
+    "hblank": {
+      "available": true,
+      "value": 240,
+      "min": 240,
+      "max": 240,
+      "step": 1,
+      "flags": 4,
+      "writable": false
+    },
+    "vblank": {
+      "available": true,
+      "value": 1300,
+      "min": 1300,
+      "max": 1300,
+      "step": 1,
+      "flags": 4,
+      "writable": false
+    },
+    "pixel_rate": {
+      "available": true,
+      "value": 324000000,
+      "min": 324000000,
+      "max": 324000000,
+      "step": 1,
+      "flags": 4,
+      "writable": false
+    }
+  },
+  "exposure_native_unit": "sensor rows, not milliseconds",
+  "actual_capture_fps_measured": false
+}

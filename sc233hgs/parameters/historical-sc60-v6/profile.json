@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "sensor": "SC233HGS",
+  "camera_binding": "m01_b_sc233hgs 1-0030",
+  "exposure_rows": 1500,
+  "black_levels_rgb8": [
+    16,
+    16,
+    16
+  ],
+  "wb_gains": [
+    1.3071923159823258,
+    0.6708862987192771,
+    1.3432986745599065
+  ],
+  "software_display_adjustments": {
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "gamma": 2.0
+  },
+  "calibration_events": [
+    {
+      "kind": "white_roi_locked",
+      "gains": [
+        1.2237448453738333,
+        0.7203627187266021,
+        1.2584209788733733
+      ],
+      "elapsed": 102.55654030002188
+    },
+    {
+      "kind": "covered_lens_black",
+      "levels_rgb8": [
+        16,
+        16,
+        16
+      ],
+      "elapsed": 347.36912809999194
+    },
+    {
+      "kind": "white_roi_locked",
+      "gains": [
+        1.3071923159823258,
+        0.6708862987192771,
+        1.3432986745599065
+      ],
+      "elapsed": 477.2407160999719
+    }
+  ],
+  "basis": "Measured covered lens and central white paper under 2026-12-03 lighting; re-sample after changing lighting/module"
+}

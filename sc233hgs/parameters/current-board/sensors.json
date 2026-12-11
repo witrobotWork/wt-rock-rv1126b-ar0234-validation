@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "sensors": [
+    {
+      "node": "/dev/v4l-subdev4",
+      "name": "m01_b_sc233hgs 1-0030"
+    },
+    {
+      "node": "/dev/v4l-subdev9",
+      "name": "m00_b_sc233hgs 4-0030"
+    }
+  ]
+}
